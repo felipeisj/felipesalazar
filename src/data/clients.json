@@ -1,22 +1,5 @@
 [
   {
-    "id": "mpf-rental",
-    "name": "MPF Rental",
-    "category": "IA",
-    "description": "Asistente de WhatsApp con IA que atiende y califica solicitudes de arriendo de maquinaria, con CRM y reportes de anuncios.",
-    "logoText": "MPF",
-    "logoColor": "from-indigo-600 to-violet-500",
-    "badgeBg": "bg-indigo-50 text-indigo-700 border-indigo-200/60",
-    "badgeText": "Asistente IA",
-    "projectHighlights": [
-      "Bot de WhatsApp 24/7",
-      "Leads calificados",
-      "Google y Meta Ads"
-    ],
-    "logoImage": "saer-ti/clients/ktnmdxo9xr9ngduuq1sf",
-    "url": "https://mpfrental.cl"
-  },
-  {
     "id": "mpf-ingenieria",
     "name": "MPF Ingeniería",
     "category": "Construcción",
@@ -65,6 +48,23 @@
     ],
     "logoImage": "saer-ti/clients/aisqadscabhk1h5uwyq0",
     "url": "https://metalaustral.cl"
+  },
+  {
+    "id": "mpf-rental",
+    "name": "MPF Rental",
+    "category": "IA",
+    "description": "Asistente de WhatsApp con IA que atiende y califica solicitudes de arriendo de maquinaria, con CRM y reportes de anuncios.",
+    "logoText": "MPF",
+    "logoColor": "from-indigo-600 to-violet-500",
+    "badgeBg": "bg-indigo-50 text-indigo-700 border-indigo-200/60",
+    "badgeText": "Asistente IA",
+    "projectHighlights": [
+      "Bot de WhatsApp 24/7",
+      "Leads calificados",
+      "Google y Meta Ads"
+    ],
+    "logoImage": "saer-ti/clients/ktnmdxo9xr9ngduuq1sf",
+    "url": "https://mpfrental.cl"
   },
   {
     "id": "lumarty",

@@ -20,7 +20,6 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <Assistant />
         <Services />
 
         {/* Clientes Section */}
@@ -41,6 +40,7 @@ export default function Home() {
           </div>
         </section>
 
+        <Assistant />
         <HowWeWork />
         <About />
         <Contact />

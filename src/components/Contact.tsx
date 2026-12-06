@@ -13,7 +13,7 @@ export default function Contact() {
     name: "",
     email: "",
     whatsapp: "",
-    budget: "Asistente de WhatsApp con IA",
+    budget: "Software a medida",
     message: "",
   });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -168,9 +168,10 @@ export default function Contact() {
                       onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
                       className="w-full rounded-lg border border-line pl-3 pr-6 py-2 text-[13px] md:text-sm text-ink bg-paper focus:outline-none focus:border-accent transition-colors cursor-pointer"
                     >
-                      <option value="Asistente de WhatsApp con IA">{t("contact.budgetOption1")}</option>
+                      <option value="Software a medida">{t("contact.budgetOption1")}</option>
                       <option value="Automatización con IA">{t("contact.budgetOption2")}</option>
-                      <option value="Software a medida / otro">{t("contact.budgetOption3")}</option>
+                      <option value="Atención por WhatsApp con IA">{t("contact.budgetOption3")}</option>
+                      <option value="Soporte y mejoras">{t("contact.budgetOption4")}</option>
                     </select>
                   </div>
                 </div>

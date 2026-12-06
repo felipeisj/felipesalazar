@@ -80,13 +80,11 @@ export default function Hero() {
         >
           {language === "es" ? (
             <>
-              Automatizo la atención y las ventas de tu empresa{" "}
-              <span className="text-accent">con IA</span>.
+              Software y <span className="text-accent">automatización</span> a medida para empresas.
             </>
           ) : (
             <>
-              I automate customer service and sales{" "}
-              <span className="text-accent">with AI</span>.
+              Custom software and <span className="text-accent">automation</span> for businesses.
             </>
           )}
         </h1>
@@ -110,7 +108,7 @@ export default function Hero() {
             {t("hero.whatsappCTA")}
           </a>
           <a
-            href="#asistente"
+            href="#services"
             className="inline-flex items-center gap-2 rounded-full bg-accent text-white hover:bg-accent-ink px-5 py-2.5 text-sm font-semibold transition-colors shadow-sm"
           >
             {t("hero.howCTA")}

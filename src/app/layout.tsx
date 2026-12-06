@@ -11,9 +11,9 @@ const poppins = Poppins({
 });
 
 const SITE_URL = "https://felipesalazar.cl";
-const SITE_TITLE = "Asistentes de WhatsApp con IA y automatización para empresas | Felipe Salazar";
+const SITE_TITLE = "Software a medida y automatización con IA para empresas | Felipe Salazar";
 const SITE_DESCRIPTION =
-  "Automatizo la atención y las ventas de tu empresa con IA: asistentes de WhatsApp que responden 24/7, califican y derivan a tus vendedores, más software a medida para tu operación. Chile, trato directo.";
+  "Software a medida y automatización con IA para empresas en Chile: sistemas internos y apps de terreno, automatización de procesos y atención por WhatsApp. Trato directo con un desarrollador senior.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   keywords: [
     "Felipe Salazar",
-    "bot de whatsapp con ia",
-    "asistente de whatsapp para empresas",
-    "automatizar whatsapp empresa chile",
-    "crm whatsapp chile",
-    "automatización con inteligencia artificial",
-    "chatbot whatsapp ventas",
     "software a medida chile",
+    "desarrollo de software para empresas",
+    "automatización de procesos con ia",
     "software para constructoras",
+    "control de combustible empresa",
     "software arriendo de maquinaria",
+    "sistema de gestión de flota",
+    "bot de whatsapp con ia",
+    "automatizar whatsapp empresa",
   ],
   alternates: { canonical: "/" },
   openGraph: {
