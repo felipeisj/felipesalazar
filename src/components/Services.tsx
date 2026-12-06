@@ -55,7 +55,7 @@ export default function Services() {
                     }`}
                 >
                   {/* Accessible link (inactive parts scroll to contact, active button triggers whatsapp) */}
-                  <a href="#contact" className="absolute inset-0 z-30" aria-label={service.title} />
+                  <a href={service.href} className="absolute inset-0 z-30" aria-label={service.title} />
 
                   {/* Background Image */}
                   <div className="absolute inset-0 z-0">

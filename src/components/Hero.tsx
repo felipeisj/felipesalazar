@@ -3,11 +3,10 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import Image from "next/image";
-import Link from "next/link";
-import { Mail, Sparkles } from "lucide-react";
+import { ArrowDown, Mail } from "lucide-react";
 import { PERSONAL } from "@/lib/data";
 import { useLanguage } from "@/context/LanguageContext";
-import { GithubIcon, LinkedinIcon } from "./icons";
+import { LinkedinIcon } from "./icons";
 
 export default function Hero() {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -68,20 +67,28 @@ export default function Hero() {
           <span className="absolute bottom-2.5 right-2.5 block h-5 w-5 rounded-full bg-emerald-400 ring-4 ring-white animate-ping opacity-75 z-10" />
         </div>
 
+        <p
+          data-hero-item
+          className="mt-4 text-xs font-bold uppercase tracking-widest text-accent"
+        >
+          {t("hero.eyebrow")}
+        </p>
+
         <h1
           data-hero-item
-          className="mt-6 font-display font-extrabold text-4xl sm:text-5xl md:text-6xl tracking-tight text-balance text-ink leading-[1.1]"
+          className="mt-4 font-display font-extrabold text-4xl sm:text-5xl md:text-6xl tracking-tight text-balance text-ink leading-[1.1]"
         >
           {language === "es" ? (
             <>
-              Desarrollador de <span className="text-accent">Software a Medida</span> y Apps Móviles.
+              Automatizo la atención y las ventas de tu empresa{" "}
+              <span className="text-accent">con IA</span>.
             </>
           ) : (
             <>
-              Custom <span className="text-accent">Software &amp; Mobile App</span> Developer.
+              I automate customer service and sales{" "}
+              <span className="text-accent">with AI</span>.
             </>
-          )
-          }
+          )}
         </h1>
 
         <p
@@ -93,14 +100,7 @@ export default function Hero() {
 
         <div data-hero-item className="mt-8 flex flex-wrap items-center justify-center gap-2.5">
           <a
-            href="https://demos.felipesalazar.cl/solicitar"
-            className="inline-flex items-center gap-2 rounded-full bg-accent text-white hover:bg-accent-ink px-5 py-2.5 text-sm font-semibold transition-colors shadow-sm group cursor-pointer"
-          >
-            <Sparkles size={15} className="fill-current animate-pulse text-white" />
-            {language === "es" ? "Solicitar Demo Gratis" : "Request Free Demo"}
-          </a>
-          <a
-            href={PERSONAL.whatsapp}
+            href={`${PERSONAL.whatsapp}?text=${encodeURIComponent(t("hero.whatsappMessage"))}`}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackConversion(process.env.NEXT_PUBLIC_GOOGLE_ADS_WHATSAPP_CONVERSION_LABEL)}
@@ -110,7 +110,14 @@ export default function Hero() {
             {t("hero.whatsappCTA")}
           </a>
           <a
-            href={`mailto:${PERSONAL.email}?subject=Cotizaci%C3%B3n%20de%20Proyecto%20Web%20/%20App`}
+            href="#asistente"
+            className="inline-flex items-center gap-2 rounded-full bg-accent text-white hover:bg-accent-ink px-5 py-2.5 text-sm font-semibold transition-colors shadow-sm"
+          >
+            {t("hero.howCTA")}
+            <ArrowDown size={15} />
+          </a>
+          <a
+            href={`mailto:${PERSONAL.email}?subject=Consulta%20desde%20felipesalazar.cl`}
             onClick={() => trackConversion(process.env.NEXT_PUBLIC_GOOGLE_ADS_EMAIL_CONVERSION_LABEL)}
             className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2.5 text-sm text-ink hover:border-accent hover:text-accent transition-colors shadow-sm"
           >

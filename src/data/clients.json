@@ -1,17 +1,34 @@
 [
   {
+    "id": "mpf-rental",
+    "name": "MPF Rental",
+    "category": "IA",
+    "description": "Asistente de WhatsApp con IA que atiende y califica solicitudes de arriendo de maquinaria, con CRM y reportes de anuncios.",
+    "logoText": "MPF",
+    "logoColor": "from-indigo-600 to-violet-500",
+    "badgeBg": "bg-indigo-50 text-indigo-700 border-indigo-200/60",
+    "badgeText": "Asistente IA",
+    "projectHighlights": [
+      "Bot de WhatsApp 24/7",
+      "Leads calificados",
+      "Google y Meta Ads"
+    ],
+    "logoImage": "saer-ti/clients/ktnmdxo9xr9ngduuq1sf",
+    "url": "https://mpfrental.cl"
+  },
+  {
     "id": "mpf-ingenieria",
     "name": "MPF Ingeniería",
     "category": "Construcción",
-    "description": "Centralización de reportes técnicos de obra, gestión de rendimientos e integración de control de combustible.",
+    "description": "Reportes de obra, rendimientos y control de combustible para una constructora con faenas en el sur y el norte de Chile.",
     "logoText": "MPF",
     "logoColor": "from-blue-600 to-cyan-500",
     "badgeBg": "bg-blue-50 text-blue-700 border-blue-200/60",
     "badgeText": "Ingeniería y Obras",
     "projectHighlights": [
       "Control de combustible",
-      "Gestión MOP",
-      "Reportes de terreno"
+      "Reportes de terreno",
+      "Funciona sin señal"
     ],
     "logoImage": "saer-ti/clients/ktnmdxo9xr9ngduuq1sf",
     "url": "https://mpfrental.cl"
@@ -20,15 +37,15 @@
     "id": "fleetcore",
     "name": "FleetCore",
     "category": "Desarrollo a Medida",
-    "description": "Plataforma para gestionar proyectos de ingeniería, optimización de recursos y control de flota.",
+    "description": "Plataforma de gestión de flota y obra: mantenciones, combustible, personal y finanzas en un solo panel.",
     "logoText": "FC",
     "logoColor": "from-amber-600 to-orange-500",
     "badgeBg": "bg-amber-50 text-amber-700 border-amber-200/60",
-    "badgeText": "Gestión & Ingeniería",
+    "badgeText": "SaaS de flota",
     "projectHighlights": [
       "Control de flota",
-      "Mantenimiento predictivo",
-      "Reportes técnicos"
+      "Mantenciones",
+      "Multiempresa"
     ],
     "url": "https://fleetcore.cl"
   },
@@ -36,15 +53,15 @@
     "id": "metal-austral",
     "name": "Metal-Austral",
     "category": "Construcción",
-    "description": "Plataforma para control de proyectos de montaje y fabricación de estructuras metálicas.",
+    "description": "Sitio y CRM con asistente de WhatsApp para una empresa de galpones y estructuras metálicas.",
     "logoText": "MA",
     "logoColor": "from-slate-700 to-slate-500",
     "badgeBg": "bg-slate-100 text-slate-700 border-slate-200/60",
     "badgeText": "Estructuras Metálicas",
     "projectHighlights": [
-      "Trazabilidad de piezas",
-      "Avance de montaje",
-      "Control de calidad"
+      "Captación de leads",
+      "CRM",
+      "Panel autoadministrable"
     ],
     "logoImage": "saer-ti/clients/aisqadscabhk1h5uwyq0",
     "url": "https://metalaustral.cl"

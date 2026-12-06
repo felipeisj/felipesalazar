@@ -1,6 +1,6 @@
 "use client";
 
-import { HardHat, Code2, Smartphone, ShieldCheck } from 'lucide-react';
+import { HardHat, Code2, Smartphone, ShieldCheck, Bot } from 'lucide-react';
 import initialClients from '@/data/clients.json';
 import { getCloudinaryUrl } from '@/lib/cloudinary-helper';
 import { useLanguage } from '@/context/LanguageContext';
@@ -8,7 +8,7 @@ import { useLanguage } from '@/context/LanguageContext';
 interface ClientProject {
   id?: string;
   name: string;
-  category: 'Construcción' | 'Desarrollo a Medida' | 'Apps Móviles';
+  category: 'Construcción' | 'Desarrollo a Medida' | 'Apps Móviles' | 'IA';
   description: string;
   logoText: string;
   logoColor: string;
@@ -31,6 +31,8 @@ export function ClientPanel() {
         return <Code2 className="h-3.5 w-3.5" />;
       case 'Apps Móviles':
         return <Smartphone className="h-3.5 w-3.5" />;
+      case 'IA':
+        return <Bot className="h-3.5 w-3.5" />;
     }
   };
 
