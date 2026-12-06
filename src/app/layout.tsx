@@ -11,9 +11,9 @@ const poppins = Poppins({
 });
 
 const SITE_URL = "https://felipesalazar.cl";
-const SITE_TITLE = "Desarrollo de Software a Medida y Apps Móviles | Felipe Salazar";
+const SITE_TITLE = "Asistentes de WhatsApp con IA y automatización para empresas | Felipe Salazar";
 const SITE_DESCRIPTION =
-  "Desarrollo profesional de aplicaciones móviles iOS/Android, sitios web y catálogos de venta a medida en Chile. Trato directo, transparente y sin agencias intermediarias. Cotiza tu proyecto gratis.";
+  "Automatizo la atención y las ventas de tu empresa con IA: asistentes de WhatsApp que responden 24/7, califican y derivan a tus vendedores, más software a medida para tu operación. Chile, trato directo.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -24,15 +24,15 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   keywords: [
     "Felipe Salazar",
-    "desarrollo de software chile",
-    "crear aplicacion movil chile",
-    "desarrollador react native chile",
-    "paginas web a medida chile",
-    "desarrollo e-commerce chile",
-    "desarrollo de aplicaciones moviles",
-    "programador freelance chile",
-    "acelerar pagina web lenta",
-    "software para empresas chile",
+    "bot de whatsapp con ia",
+    "asistente de whatsapp para empresas",
+    "automatizar whatsapp empresa chile",
+    "crm whatsapp chile",
+    "automatización con inteligencia artificial",
+    "chatbot whatsapp ventas",
+    "software a medida chile",
+    "software para constructoras",
+    "software arriendo de maquinaria",
   ],
   alternates: { canonical: "/" },
   openGraph: {

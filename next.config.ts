@@ -15,12 +15,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // El form viejo se consolidó en la landing de demos.
-      {
-        source: "/waitlist",
-        destination: "https://demos.felipesalazar.cl/solicitar",
-        permanent: false,
-      },
+      // El funnel de demos gratis (demos.felipesalazar.cl) se dio de baja en
+      // dic-2026. Las URLs viejas (anuncios, links compartidos) caen al contacto.
+      { source: "/waitlist", destination: "/#contact", permanent: true },
+      { source: "/demo", destination: "/#contact", permanent: true },
+      // Tarifario viejo de sitios web (dado de baja con el reposicionamiento).
+      { source: "/tarifario.html", destination: "/#contact", permanent: true },
     ];
   },
 };

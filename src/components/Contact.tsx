@@ -13,7 +13,7 @@ export default function Contact() {
     name: "",
     email: "",
     whatsapp: "",
-    budget: "Web Autoadmin. ($400k)",
+    budget: "Asistente de WhatsApp con IA",
     message: "",
   });
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -44,7 +44,7 @@ export default function Contact() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           access_key: accessKey,
-          subject: `Nuevo Lead: ${formData.name} - Presupuesto: ${formData.budget}`,
+          subject: `Nuevo lead: ${formData.name} - Interés: ${formData.budget}`,
           from_name: "Felipe Servicios Portafolio",
           ...formData,
         }),
@@ -59,7 +59,7 @@ export default function Contact() {
           name: "",
           email: "",
           whatsapp: "",
-          budget: "Web Autoadmin. ($400k)",
+          budget: "Asistente de WhatsApp con IA",
           message: "",
         });
       } else {
@@ -168,9 +168,9 @@ export default function Contact() {
                       onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
                       className="w-full rounded-lg border border-line pl-3 pr-6 py-2 text-[13px] md:text-sm text-ink bg-paper focus:outline-none focus:border-accent transition-colors cursor-pointer"
                     >
-                      <option value="Web Autoadmin. ($400k)">{t("contact.budgetOption1")}</option>
-                      <option value="E-Commerce / Tienda ($1M)">{t("contact.budgetOption2")}</option>
-                      <option value="App / Sistema a medida">{t("contact.budgetOption3")}</option>
+                      <option value="Asistente de WhatsApp con IA">{t("contact.budgetOption1")}</option>
+                      <option value="Automatización con IA">{t("contact.budgetOption2")}</option>
+                      <option value="Software a medida / otro">{t("contact.budgetOption3")}</option>
                     </select>
                   </div>
                 </div>

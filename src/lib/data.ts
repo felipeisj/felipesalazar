@@ -1,68 +1,55 @@
 export const PERSONAL = {
   name: "Felipe Salazar",
   firstName: "Felipe",
-  role: "Consultor de Software & Desarrollador Senior",
+  role: "IA, automatización y software para empresas",
   email: "hola@felipesalazar.cl",
   whatsapp: "https://wa.me/56949290943",
   github: "https://github.com/felipeisj",
   linkedin: "https://www.linkedin.com/in/felipe-salazar-jimenez/",
-  location: "Chile · Remoto",
+  location: "Los Ríos, Chile · Remoto",
 };
 
 export const NAV_LINKS = [
   { label: "Inicio", href: "#top" },
+  { label: "Asistente IA", href: "#asistente" },
   { label: "Servicios", href: "#services" },
-  { label: "Clientes", href: "#clientes" },
+  { label: "Casos", href: "#clientes" },
   { label: "Sobre mí", href: "#about" },
   { label: "Contacto", href: "#contact" },
 ];
 
+// Textos en translations.ts (services.items, mismo orden). Acá van imagen y color.
 export const SERVICES = [
   {
-    title: "Apps Móviles",
-    subtitle: "Desarrollo de aplicaciones que funcionan tanto en iPhone como en Android, optimizando tu costo de desarrollo.",
-    href: "#contact",
+    title: "Asistente de WhatsApp",
+    subtitle: "Un bot con IA que atiende, califica y deriva a tus clientes.",
+    href: "#asistente",
     imageSrc: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1200&auto=format&fit=crop",
-    tag: "iOS & Android",
-    actionText: "Cotizar Aplicación",
-    color: "#4640de", // Premium Accent Blue
-    features: [
-      "Funciona sin Internet (base local)",
-      "Notificaciones push (alertas directas)",
-      "Mapa y geolocalización GPS",
-      "Pagos seguros in-app"
-    ]
+    tag: "Producto · Mensualidad",
+    actionText: "Ver cómo funciona",
+    color: "#4640de",
+    features: [] as string[],
   },
   {
-    title: "Sitios Web & Venta",
-    subtitle: "Sitios web y sistemas de venta rápidos y autoadministrables adaptados a las necesidades reales de tu empresa.",
+    title: "Automatización con IA",
+    subtitle: "Informes, documentos y sistemas que trabajan solos.",
     href: "#contact",
-    imageSrc: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
-    tag: "E-Commerce & Gestión",
-    actionText: "Cotizar Plataforma",
-    color: "#4f46e5", // Royal Indigo
-    features: [
-      "Panel para actualizar stock e imágenes",
-      "Pasarela de pago nacional (Webpay)",
-      "Diseño adaptable a celulares",
-      "Buscadores avanzados y filtros"
-    ]
+    imageSrc: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop",
+    tag: "IA aplicada",
+    actionText: "Contarte mi caso",
+    color: "#2c27a8",
+    features: [] as string[],
   },
   {
-    title: "Aceleración Web",
-    subtitle: "Optimizamos tu página web lenta para mejorar la experiencia de usuario y evitar la pérdida de ventas.",
+    title: "Software para tu operación",
+    subtitle: "Sistemas internos y apps de terreno, incluso sin señal.",
     href: "#contact",
-    imageSrc: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
-    tag: "Rendimiento & SEO",
-    actionText: "Pedir Diagnóstico Gratis",
-    color: "#0f766e", // Deep Teal
-    features: [
-      "Carga instantánea en conexiones 4G/5G",
-      "Mejora de puntaje en Google (Core Web Vitals)",
-      "Reducción de costos en servidores",
-      "SEO técnico para mejor posicionamiento"
-    ]
-  }
+    imageSrc: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200&auto=format&fit=crop",
+    tag: "A medida",
+    actionText: "Conversar el proyecto",
+    color: "#0f766e",
+    features: [] as string[],
+  },
 ];
 
 export const EXPERIENCE = [
@@ -180,6 +167,8 @@ export const PROJECTS: Project[] = [
 ];
 
 export const STACK = [
+  "IA / LLMs",
+  "WhatsApp Cloud API",
   "TypeScript",
   "React",
   "Next.js",
@@ -188,6 +177,7 @@ export const STACK = [
   "Python",
   "AWS",
   "Supabase",
+  "Firebase",
   "PostgreSQL",
   "Docker",
 ];

@@ -2,9 +2,9 @@
 
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
+import Assistant from "@/components/Assistant";
 import Services from "@/components/Services";
 import HowWeWork from "@/components/HowWeWork";
-import DemoBanner from "@/components/DemoBanner";
 import { ClientPanel } from "@/components/ClientPanel";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
@@ -20,11 +20,8 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <Assistant />
         <Services />
-        <HowWeWork />
-
-        {/* Demo gratis -> demos.felipesalazar.cl */}
-        <DemoBanner />
 
         {/* Clientes Section */}
         <section id="clientes" className="py-16 md:py-20 border-t border-line bg-white overflow-hidden">
@@ -44,6 +41,7 @@ export default function Home() {
           </div>
         </section>
 
+        <HowWeWork />
         <About />
         <Contact />
       </main>
