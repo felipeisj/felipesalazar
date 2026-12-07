@@ -1,7 +1,7 @@
 export const PERSONAL = {
   name: "Felipe Salazar",
   firstName: "Felipe",
-  role: "IA, automatización y software para empresas",
+  role: "Software y automatización para empresas",
   email: "hola@felipesalazar.cl",
   whatsapp: "https://wa.me/56949290943",
   github: "https://github.com/felipeisj",
@@ -11,8 +11,7 @@ export const PERSONAL = {
 
 export const NAV_LINKS = [
   { label: "Inicio", href: "#top" },
-  { label: "Asistente IA", href: "#asistente" },
-  { label: "Servicios", href: "#services" },
+  { label: "Soluciones", href: "#services" },
   { label: "Casos", href: "#clientes" },
   { label: "Sobre mí", href: "#about" },
   { label: "Contacto", href: "#contact" },
@@ -21,13 +20,13 @@ export const NAV_LINKS = [
 // Textos en translations.ts (services.items, mismo orden). Acá van imagen y color.
 export const SERVICES = [
   {
-    title: "Asistente de WhatsApp",
-    subtitle: "Un bot con IA que atiende, califica y deriva a tus clientes.",
-    href: "#asistente",
-    imageSrc: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1200&auto=format&fit=crop",
-    tag: "Producto · Mensualidad",
-    actionText: "Ver cómo funciona",
-    color: "#4640de",
+    title: "Software para tu operación",
+    subtitle: "Sistemas internos y apps de terreno, incluso sin señal.",
+    href: "#contact",
+    imageSrc: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200&auto=format&fit=crop",
+    tag: "A medida",
+    actionText: "Conversar el proyecto",
+    color: "#0f766e",
     features: [] as string[],
   },
   {
@@ -41,13 +40,13 @@ export const SERVICES = [
     features: [] as string[],
   },
   {
-    title: "Software para tu operación",
-    subtitle: "Sistemas internos y apps de terreno, incluso sin señal.",
-    href: "#contact",
-    imageSrc: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200&auto=format&fit=crop",
-    tag: "A medida",
-    actionText: "Conversar el proyecto",
-    color: "#0f766e",
+    title: "Atención por WhatsApp",
+    subtitle: "Un bot con IA que atiende, califica y deriva a tus clientes.",
+    href: "#asistente",
+    imageSrc: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1200&auto=format&fit=crop",
+    tag: "Mensualidad",
+    actionText: "Ver cómo funciona",
+    color: "#4640de",
     features: [] as string[],
   },
 ];
